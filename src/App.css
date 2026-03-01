@@ -5,3 +5,54 @@
 .App {
   min-height: 100vh;
 }
+
+.app-logged-in {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-tabs {
+  display: flex;
+  gap: 0;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0 1rem;
+}
+
+.app-tab {
+  padding: 0.85rem 1.25rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.18s, border-color 0.18s;
+}
+
+.app-tab:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.app-tab.active {
+  color: #fff;
+  border-bottom-color: rgba(99, 102, 241, 0.9);
+}
+
+.app-tab-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.app-tab-content .chat-layout {
+  height: 100%;
+  min-height: 0;
+}
